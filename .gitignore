@@ -1,0 +1,106 @@
+# ======================
+# PYTHON / DJANGO BASICS
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# ======================
+# DJANGO SPECIFIC
+# ======================
+db.sqlite3
+local_settings.py
+media/
+staticfiles/
+static/
+.env
+.env.*
+.envrc
+*.env
+
+# Django migrations cache
+*/migrations/__pycache__/
+*/migrations/*.pyc
+*/migrations/*.pyo
+*/migrations/*.pyd
+
+# ======================
+# PYTHON ENVIRONMENTS
+# ======================
+venv/
+ENV/
+env/
+.venv/
+Pipfile.lock
+poetry.lock
+
+# ======================
+# LOGS / TEMP FILES
+# ======================
+*.log
+*.pot
+*.mo
+*.pid
+*.seed
+*.bak
+*.swp
+*.swo
+*.orig
+*.tmp
+*.temp
+*.cache/
+*.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# ======================
+# GUNICORN / NGINX
+# ======================
+*.sock
+logs/
+gunicorn.log
+error.log
+access.log
+
+# ======================
+# AWS / CLOUD
+# ======================
+.aws/
+*.pem
+*.crt
+*.key
+*.csr
+*.p12
+*.jks
+
+# ======================
+# FRONTEND / NEXT.JS (if same repo)
+# ======================
+node_modules/
+.next/
+dist/
+build/
+out/
+package-lock.json
+yarn.lock
+
+# ======================
+# MISC
+# ======================
+__MACOSX/
+.DS_Store
+*.bak
+*.tmp
+
